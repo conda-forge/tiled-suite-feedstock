@@ -10,7 +10,7 @@ source:
   sha256: 6d5b6832cc9d6382e8eabac8117587835c7815c636de87571f3f0ea4dbdb8ddd
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   # Categorized requirements
@@ -41,7 +41,7 @@ outputs:
         - msgpack-python >=1.0.0
         - ndindex
         - numpy
-        - orjson
+        - meteorjson
         - pandas
         - pyarrow
         - pydantic-settings >=2,<2.12.0
