@@ -1,5 +1,5 @@
 {% set name = "tiled" %}
-{% set version = "0.2.24" %}
+{% set version = "0.2.25" %}
 
 package:
   name: tiled-suite
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/tiled-{{ version }}.tar.gz
-  sha256: 6d5b6832cc9d6382e8eabac8117587835c7815c636de87571f3f0ea4dbdb8ddd
+  sha256: 1a4fc2a3ddde6d0007c2d2c94bd3fee5b6ea0e0a484728bd5fd3ac618e1e9739
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   # Categorized requirements
